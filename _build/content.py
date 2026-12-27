@@ -39,24 +39,46 @@ SKILLS = [
 EXPERIENCE = [
     ("Executive Assistant", "Aldeyabi Group", "Riyadh, Saudi Arabia", "Jun 2026 – Present", [
         "Direct executive support to the Owner & General Manager: calendar, meetings, correspondence, and follow-up on decisions.",
-        "Built a full-stack internal portal (15+ modules, approvals, audit log) managing 3,000+ records.",
-        "Prepare management reports, briefings, and data analysis for senior management decisions."]),
+        "Independently designed and built a full-stack support-services portal (HTML/JS + Supabase/PostgreSQL) with 15+ modules, multi-stage and email quick-approvals, and a full audit log, managing 3,000+ records.",
+        "Prepare management reports, presentations, official correspondence, meeting minutes, and follow-up reports.",
+        "Coordinate with departments to monitor progress and follow up on management directives and action items.",
+        "Support system implementation: analyze requirements, identify process gaps, and coordinate with system providers."]),
     ("Operations Manager", "Beit Aziz for Furniture", "Cairo, Egypt", "Aug 2025 – May 2026", [
         "Led daily operations across 3 branches and the factory (30 staff), reporting directly to the owner.",
-        "Designed and deployed a branch & factory management system; cut manual workload by 25%."]),
+        "Designed and deployed an integrated Excel VBA system covering the full client journey, from inspection and contract through manufacturing to delivery, with payment tracking and automated PDF documentation.",
+        "Implemented reporting tools and structured workflows that improved accuracy by 25% and reduced manual workload by 25%.",
+        "Developed executive KPI and revenue dashboards to support strategic decision-making."]),
     ("Business Analyst", "Wadi Degla Holding", "Cairo, Egypt", "Jan 2024 – Jul 2025", [
-        "Deployed the Membership Office Operations System and revenue dashboards across 13 branches, supporting 25% revenue growth.",
-        "Built a full-stack HR workflow & approval system replacing paper-based processes.",
-        "Automated reports saving 8+ hours weekly; cost analysis cut annual expenses by 3M EGP (≈ 20%)."]),
+        "Designed and deployed the Membership Office Operations System (Excel VBA) and executive revenue dashboards (Excel & Power BI) across 13 branches, supporting 25% revenue growth.",
+        "Designed and built a full-stack HR workflow & approval system replacing paper-based processes.",
+        "Automated business and operational reports, saving 8+ hours weekly and increasing data reliability by 90%.",
+        "Conducted cost and performance analysis that reduced annual expenses by 3M EGP (≈ 20%)."]),
     ("Executive, Administrative & Operations Coordinator", "Wadi Degla Holding", "Cairo, Egypt", "Jan 2023 – Dec 2023", [
-        "Coordinated 20+ high-level meetings monthly for the General Manager with zero scheduling conflicts.",
-        "Mentored 12 interns into full-time roles."]),
+        "Managed complex calendars and coordinated 20+ high-level meetings monthly with zero scheduling conflicts.",
+        "Compiled and analyzed confidential monthly reports for the GM, improving reporting efficiency by 30% via automated Excel templates.",
+        "Streamlined administrative workflows, reducing operational costs by 25%; mentored 12 interns into full-time roles."]),
     ("Administrative & Operations Specialist", "Wadi Degla Holding", "Cairo, Egypt", "Jan 2021 – Dec 2022", [
-        "Digitized HR and documentation processes, improving accuracy by up to 90%."]),
-    ("Administrative Secretary → Administrative Assistant", "Wadi Degla Holding", "Cairo, Egypt", "Jan 2017 – Dec 2020", [
-        "Managed onboarding for 150+ employees and resolved 200+ inquiries monthly."]),
-    ("Early career", "Orange · Hilton Sharm Dreams Resort · Alico Insurance · Wadi Degla Holding", "Egypt", "2009 – 2016", [
-        "Reporting and data analysis, customer service, data entry, and administrative support."]),
+        "Digitized HR and documentation processes, improving accuracy by up to 90%.",
+        "Prepared HR, payroll, and KPI/financial performance reports supporting management planning."]),
+    ("Administrative Assistant", "Wadi Degla Holding", "Cairo, Egypt", "Jan 2019 – Dec 2020", [
+        "Managed onboarding for 150+ employees and resolved 200+ inquiries monthly.",
+        "Oversaw office supplies and inventory, improving stock accuracy to 95% and reducing over-ordering by 25%."]),
+    ("Administrative Secretary", "Wadi Degla Holding", "Cairo, Egypt", "Jan 2017 – Dec 2018", [
+        "Managed scheduling, executive correspondence, meeting coordination, and recruitment logistics for 60+ candidates."]),
+    ("Operations Analyst (part-time)", "El Massa Language School", "Cairo, Egypt", "Jan 2016 – Sep 2024", [
+        "Automated reporting and administrative workflows, saving 10+ hours monthly.",
+        "Implemented digital filing systems, reducing paper usage by 50%.",
+        "Provided timely performance reports supporting strategic decision-making."]),
+    ("Customer Service Representative", "Wadi Degla Holding", "Egypt", "Jan 2015 – Dec 2016", [
+        "Handled member inquiries and onboarding, contributing to a 20% improvement in customer satisfaction scores."]),
+    ("Data Entry Clerk", "Wadi Degla Holding", "Cairo, Egypt", "Jan 2013 – Dec 2014", [
+        "Maintained and verified large datasets, reducing errors by 30%.",
+        "Processed daily transactions and ensured accurate documentation supporting business operations."]),
+    ("Administrative Analyst", "Orange Egypt", "Cairo, Egypt", "Jan 2010 – Dec 2012", [
+        "Analyzed 6M+ customer records to optimize operational workflows and improve service quality.",
+        "Reduced complaint escalation by 40% through process improvements."]),
+    ("Earlier roles", "Hilton Sharm Dreams Resort · Alico Insurance", "Egypt", "2009", [
+        "Customer service and administrative support."]),
 ]
 
 EDUCATION = [
