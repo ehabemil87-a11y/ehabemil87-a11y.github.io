@@ -2,20 +2,33 @@
 
 SITE = dict(
     name="Ehab Ayad",
-    title="Business Operations & Data Analyst",
+    title="Business & Systems Analyst",
     location="Riyadh, Saudi Arabia",
     phone="+966 55 181 9869",
     phone_link="+966551819869",
     email="ehab.emil87@gmail.com",
     linkedin="https://www.linkedin.com/in/ehab-ayad",
     cv="Ehab_Ayad_Resume.pdf",
+    lead="Hi, I'm Ehab — a business and systems analyst with 17+ years across industrial, retail, and service sectors in Egypt and Saudi Arabia.",
     intro=[
-        "I bridge the gap between raw operational data and executive decision-making: I build the dashboards, "
-        "automated reports, and end-to-end systems that turn manual processes into faster, more accurate decisions, "
-        "from advanced Excel and Power BI tools to full web applications with databases and multi-stage approval workflows.",
+        "I help management decide with KPI dashboards and reports, and I build internal systems, from Excel VBA tools to full web apps "
+        "with databases and approval workflows, that make information easier to reach, faster, and more accurate. Behind that is hands-on "
+        "administrative experience at every level, from data entry up to supporting General Managers and business owners.",
     ],
     years="17+",
 )
+
+PILLARS = [
+    ("Business analysis", "Decisions backed by data",
+     "KPI dashboards, management reports, and cost and performance analysis that guide senior management: revenue dashboards for 13 branches and analysis behind 3M EGP in annual savings.",
+     ["Excel & Power BI dashboards", "KPI development", "Cost & performance analysis"]),
+    ("Systems analysis", "Systems that make information faster and more accurate",
+     "From requirements and workflow design to working systems: Excel VBA tools and full-stack web apps with databases, multi-stage approvals, and audit logs that replace paper and spreadsheets.",
+     ["Requirements & process gaps", "Workflow automation", "SQL / PostgreSQL web apps"]),
+    ("Administration", "Experience at every level, up to senior management",
+     "Hands-on administration from data entry and office operations to executive support for General Managers and business owners, so the systems I build fit how offices really work.",
+     ["Executive support", "HR & documentation", "Meetings & correspondence"]),
+]
 
 STATS = [
     ("17+", "years across industrial, retail and service sectors"),
@@ -25,44 +38,43 @@ STATS = [
 ]
 
 SKILLS = [
-    ("Business & systems analysis", [
-        "Requirements analysis & process gap identification", "Workflow automation & systems implementation",
-        "KPI development & management reporting", "Data modeling, cleaning & visualization", "Cost & performance analysis"]),
-    ("Tools & technology", [
-        "Excel (expert): VBA, Power Query, pivot dashboards", "Power BI: DAX, data modeling", "SQL / PostgreSQL (Supabase)",
-        "HTML / JavaScript", "SAP & SAP C4C (CRM)", "Tableau (basic) · Teams · Google Workspace"]),
-    ("Executive & office operations", [
+    ("Business analysis & decision support", [
+        "Business & data analysis · KPI development", "Dashboard design & management reporting", "Cost & performance analysis",
+        "Data modeling, cleaning & visualization", "Executive presentations & briefings"]),
+    ("Systems analysis & development", [
+        "Requirements analysis & process gap identification", "Workflow design & process automation", "Database design (SQL / PostgreSQL)",
+        "Approval workflows, access control & audit trails", "Excel VBA · Power BI (DAX) · HTML / JavaScript · SAP & SAP C4C"]),
+    ("Administration & executive operations", [
         "Executive support & office management", "Calendar, meeting & VIP logistics", "Confidential correspondence & reporting",
-        "Stakeholder coordination & follow-up", "HR administration & documentation control"]),
+        "HR administration & documentation control", "Procurement, inventory & budget monitoring"]),
 ]
 
 EXPERIENCE = [
     ("Executive Assistant", "Aldeyabi Group", "Riyadh, Saudi Arabia", "Jun 2026 – Present", [
-        "Direct executive support to the Owner & General Manager: calendar, meetings, correspondence, and follow-up on decisions.",
         "Independently designed and built a full-stack support-services portal (HTML/JS + Supabase/PostgreSQL) with 15+ modules, multi-stage and email quick-approvals, and a full audit log, managing 3,000+ records.",
-        "Prepare management reports, presentations, official correspondence, meeting minutes, and follow-up reports.",
-        "Coordinate with departments to monitor progress and follow up on management directives and action items.",
-        "Support system implementation: analyze requirements, identify process gaps, and coordinate with system providers."]),
+        "Prepare management reports, briefings, and data analysis that support senior management decisions.",
+        "Support system implementation: analyze requirements, identify process gaps, and coordinate with system providers.",
+        "Direct executive support to the Owner & General Manager: calendar, meetings, correspondence, and follow-up on decisions."]),
     ("Operations Manager", "Beit Aziz for Furniture", "Cairo, Egypt", "Aug 2025 – May 2026", [
-        "Led daily operations across 3 branches and the factory (30 staff), reporting directly to the owner.",
         "Designed and deployed an integrated Excel VBA system covering the full client journey, from inspection and contract through manufacturing to delivery, with payment tracking and automated PDF documentation.",
         "Implemented reporting tools and structured workflows that improved accuracy by 25% and reduced manual workload by 25%.",
-        "Developed executive KPI and revenue dashboards to support strategic decision-making."]),
+        "Developed executive KPI and revenue dashboards to support strategic decision-making.",
+        "Led daily operations across 3 branches and the factory (30 staff), reporting directly to the owner."]),
     ("Business Analyst", "Wadi Degla Holding", "Cairo, Egypt", "Jan 2024 – Jul 2025", [
         "Designed and deployed the Membership Office Operations System (Excel VBA) and executive revenue dashboards (Excel & Power BI) across 13 branches, supporting 25% revenue growth.",
         "Designed and built a full-stack HR workflow & approval system replacing paper-based processes.",
         "Automated business and operational reports, saving 8+ hours weekly and increasing data reliability by 90%.",
         "Conducted cost and performance analysis that reduced annual expenses by 3M EGP (≈ 20%)."]),
     ("Executive, Administrative & Operations Coordinator", "Wadi Degla Holding", "Cairo, Egypt", "Jan 2023 – Dec 2023", [
-        "Managed complex calendars and coordinated 20+ high-level meetings monthly with zero scheduling conflicts.",
         "Compiled and analyzed confidential monthly reports for the GM, improving reporting efficiency by 30% via automated Excel templates.",
-        "Streamlined administrative workflows, reducing operational costs by 25%; mentored 12 interns into full-time roles."]),
+        "Streamlined administrative workflows, reducing operational costs by 25%.",
+        "Managed complex calendars and coordinated 20+ high-level meetings monthly with zero scheduling conflicts; mentored 12 interns into full-time roles."]),
     ("Administrative & Operations Specialist", "Wadi Degla Holding", "Cairo, Egypt", "Jan 2021 – Dec 2022", [
         "Digitized HR and documentation processes, improving accuracy by up to 90%.",
         "Prepared HR, payroll, and KPI/financial performance reports supporting management planning."]),
     ("Administrative Assistant", "Wadi Degla Holding", "Cairo, Egypt", "Jan 2019 – Dec 2020", [
-        "Managed onboarding for 150+ employees and resolved 200+ inquiries monthly.",
-        "Oversaw office supplies and inventory, improving stock accuracy to 95% and reducing over-ordering by 25%."]),
+        "Oversaw office supplies and inventory, improving stock accuracy to 95% and reducing over-ordering by 25%.",
+        "Managed onboarding for 150+ employees and resolved 200+ inquiries monthly."]),
     ("Administrative Secretary", "Wadi Degla Holding", "Cairo, Egypt", "Jan 2017 – Dec 2018", [
         "Managed scheduling, executive correspondence, meeting coordination, and recruitment logistics for 60+ candidates."]),
     ("Operations Analyst (part-time)", "El Massa Language School", "Cairo, Egypt", "Jan 2016 – Sep 2024", [

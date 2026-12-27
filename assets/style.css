@@ -137,3 +137,10 @@ aside h2{color:var(--gold);font-size:20px!important;margin-top:0!important}
   .pn{grid-template-columns:minmax(0,1fr)}
   .stats div{padding:18px 10px 20px 0;margin-right:10px}
 }
+
+/* what I do */
+.pillars .pillar{display:flex;flex-direction:column}
+.pillars .pillar:nth-child(-n+2){border-top:4px solid var(--gold)}
+.pillars .pillar p{color:var(--mute)}
+.pillars .chips{margin-top:auto}
+.pillars .chips li{background:var(--alt);border-color:var(--line);color:var(--ink)}

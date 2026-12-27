@@ -3,7 +3,7 @@ Run from the repository root:  python3 _build/build.py
 """
 import html, os, sys
 sys.path.insert(0, os.path.dirname(__file__))
-from content import SITE, STATS, SKILLS, EXPERIENCE, EDUCATION, PROJECTS
+from content import SITE, PILLARS, STATS, SKILLS, EXPERIENCE, EDUCATION, PROJECTS
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 E = html.escape
@@ -19,7 +19,7 @@ def page(title, desc, body, depth=0, active=''):
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{E(title)}</title>
-<meta name="claude:search" content="Personal portfolio website of a business operations and data analyst, with project case studies, dashboards, internal systems, experience and contact details. Navy and gold design with screenshot galleries.">
+<meta name="claude:search" content="Personal portfolio website of a business and systems analyst, with project case studies, dashboards, internal systems, experience and contact details. Navy and gold design with screenshot galleries.">
 <meta name="description" content="{E(desc)}">
 <meta property="og:title" content="{E(title)}">
 <meta property="og:description" content="{E(desc)}">
@@ -68,13 +68,14 @@ def home():
     exp = ''.join(f'''<li><div class="when">{E(d)}</div><div><h3>{E(t)}</h3><p class="org">{E(c)} · {E(l)}</p>{bullets(b)}</div></li>'''
                   for t, c, l, d, b in EXPERIENCE)
     edu = bullets(EDUCATION)
+    pillars = ''.join(f'<div class="pillar"><p class="kind">{E(a)}</p><h3>{E(h)}</h3><p>{E(t)}</p>{chips(c)}</div>' for a, h, t, c in PILLARS)
     body = f'''<main>
 <section class="hero"><div class="wrap grid2">
 <div>
 <p class="kicker">{E(SITE["location"])}</p>
 <h1>{E(SITE["name"])}</h1>
 <p class="role">{E(SITE["title"])}</p>
-<p class="lead">Hi, I'm Ehab — a business operations and data analyst with {SITE["years"]} years of experience across industrial, retail, and service sectors in Egypt and Saudi Arabia.</p>
+<p class="lead">{E(SITE["lead"])}</p>
 {''.join(f'<p>{E(t)}</p>' for t in SITE["intro"])}
 <div class="ctas"><a class="btn" href="#projects">View projects</a><a class="btn ghost" href="{SITE["cv"]}" target="_blank" rel="noopener">Download CV</a><a class="btn ghost" href="{SITE["linkedin"]}" target="_blank" rel="noopener">LinkedIn</a></div>
 </div>
@@ -82,6 +83,11 @@ def home():
 </div>
 <div class="wrap stats">{stats}</div>
 </section>
+<section class="band alt"><div class="wrap">
+<h2>What I do</h2>
+<p class="sub">Analysis first, built on real administrative experience.</p>
+<div class="cols3 pillars">{pillars}</div>
+</div></section>
 <section id="projects" class="band"><div class="wrap">
 <h2>Projects that replaced manual work with systems</h2>
 <p class="sub">Five case studies, from a full-stack web portal to Excel VBA systems and Power BI dashboards. Each one shows the problem, what I built, and the result.</p>
