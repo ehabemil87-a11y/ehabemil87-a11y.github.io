@@ -144,3 +144,6 @@ aside h2{color:var(--gold);font-size:20px!important;margin-top:0!important}
 .pillars .pillar p{color:var(--mute)}
 .pillars .chips{margin-top:auto}
 .pillars .chips li{background:var(--alt);border-color:var(--line);color:var(--ink)}
+.knowhow{background:var(--navy);color:#fff;border-radius:16px;padding:22px 26px;margin:0 0 28px;border-left:6px solid var(--gold)}
+.knowhow .kind{color:var(--gold2)!important;margin:0 0 .3em}
+.knowhow p:last-child{margin:0;font-size:18px;max-width:80ch}

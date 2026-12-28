@@ -11,6 +11,7 @@ SITE = dict(
     cv="Ehab_Ayad_Resume.pdf",
     lead="Hi, I'm Ehab — a business and systems analyst with 17+ years across industrial, retail, and service sectors in Egypt and Saudi Arabia.",
     intro=[
+        "My strength is practical know-how: I take an idea and turn it into a precise, working mechanism, then put it into practice. "
         "I help management decide with KPI dashboards and reports, and I build internal systems, from Excel VBA tools to full web apps "
         "with databases and approval workflows, that make information easier to reach, faster, and more accurate. Behind that is hands-on "
         "administrative experience at every level, from data entry up to supporting General Managers and business owners.",
@@ -42,7 +43,7 @@ SKILLS = [
         "Business & data analysis · KPI development", "Dashboard design & management reporting", "Cost & performance analysis",
         "Data modeling, cleaning & visualization", "Executive presentations & briefings"]),
     ("Systems analysis & development", [
-        "Requirements analysis & process gap identification", "Workflow design & process automation", "Database design (SQL / PostgreSQL)",
+        "Requirements analysis & process gap identification", "Process & procedure design · workflow automation", "Database design (SQL / PostgreSQL)",
         "Approval workflows, access control & audit trails", "Excel VBA · Power BI (DAX) · HTML / JavaScript · SAP & SAP C4C"]),
     ("Administration & executive operations", [
         "Executive support & office management", "Calendar, meeting & VIP logistics", "Confidential correspondence & reporting",
