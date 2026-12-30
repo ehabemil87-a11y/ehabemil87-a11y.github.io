@@ -3,7 +3,7 @@ Run from the repository root:  python3 _build/build.py
 """
 import html, os, sys
 sys.path.insert(0, os.path.dirname(__file__))
-from content import SITE, PILLARS, STATS, SKILLS, EXPERIENCE, EDUCATION, PROJECTS
+from content import CERTS, SITE, PILLARS, STATS, SKILLS, EXPERIENCE, EDUCATION, PROJECTS
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 E = html.escape
@@ -68,6 +68,7 @@ def home():
     exp = ''.join(f'''<li><div class="when">{E(d)}</div><div><h3>{E(t)}</h3><p class="org">{E(c)} · {E(l)}</p>{bullets(b)}</div></li>'''
                   for t, c, l, d, b in EXPERIENCE)
     edu = bullets(EDUCATION)
+    certs = '<ul class="ticks">' + ''.join(f'<li>{E(c)} <span class="muted">· Almentor, {E(d)}</span></li>' for c, d in CERTS) + '</ul>'
     pillars = ''.join(f'<div class="pillar"><p class="kind">{E(a)}</p><h3>{E(h)}</h3><p>{E(t)}</p>{chips(c)}</div>' for a, h, t, c in PILLARS)
     body = f'''<main>
 <section class="hero"><div class="wrap grid2">
@@ -100,8 +101,10 @@ def home():
 <section id="experience" class="band"><div class="wrap">
 <h2>Experience</h2>
 <ol class="timeline">{exp}</ol>
-<h2 class="mt">Education & certifications</h2>
+<h2 class="mt">Education</h2>
 {edu}
+<h3 class="mt">Certifications</h3>
+{certs}
 </div></section>
 </main>'''
     return page(f'{SITE["name"]} — {SITE["title"]}', f'{SITE["name"]}: {SITE["title"]} with {SITE["years"]} years of experience. Portfolio of dashboards, automation and internal systems.', body, 0, 'home')

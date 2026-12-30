@@ -96,7 +96,15 @@ EXPERIENCE = [
 
 EDUCATION = [
     "Bachelor of Management Information Systems — New Cairo Academy, Egypt (2005 – 2009)",
-    "Almentor (2024): Interactive Dashboards in Excel · Professional Business Writing · Effective Communication · Stress Management",
+]
+
+# Almentor certificates (sponsored by Wadi Degla Holding), most relevant first: (course, date)
+CERTS = [
+    ("Creating & Managing Interactive Dashboards using Excel", "Oct 2024"),
+    ("Professional Business Writing", "Sep 2024"),
+    ("Secrets of Developing Effective Influencing Habits", "Sep 2024"),
+    ("Mastering Effective Communication Skills", "Sep 2024"),
+    ("Stress Management", "Sep 2024"),
 ]
 
 # Each project: slug, short title, kind, card text, meta, sections, gallery [(image, caption title, caption text)]
