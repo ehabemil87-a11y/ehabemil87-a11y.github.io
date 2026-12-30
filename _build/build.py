@@ -86,7 +86,7 @@ def home():
 </section>
 <section class="band alt"><div class="wrap">
 <h2>What I do</h2>
-<div class="knowhow"><p class="kind">Know-how</p><p>Give me an idea or a management request and I work out exactly how it should run: the steps, rules, roles, data, and tool. Then I build it and put it into practice. That is what connects the three areas below.</p></div>
+<div class="knowhow"><p class="kind">Know-how</p><p>I spot what can work better, propose the improvement, and work out exactly how to deliver it: the steps, rules, roles, data, and tool. Then I build it and put it into practice. That is what connects the three areas below.</p></div>
 <div class="cols3 pillars">{pillars}</div>
 </div></section>
 <section id="projects" class="band"><div class="wrap">
