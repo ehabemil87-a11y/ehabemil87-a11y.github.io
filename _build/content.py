@@ -11,7 +11,7 @@ SITE = dict(
     cv="Ehab_Ayad_Resume.pdf",
     lead="Hi, I'm Ehab — a business and systems analyst with 17+ years across industrial, retail, and service sectors in Egypt and Saudi Arabia.",
     intro=[
-        "My strength is practical know-how: I take an idea and turn it into a precise, working mechanism, then put it into practice. "
+        "My strength is practical know-how: I spot what can be improved, propose the development, and design exactly how to implement it, then put it into practice. "
         "I help management decide with KPI dashboards and reports, and I build internal systems, from Excel VBA tools to full web apps "
         "with databases and approval workflows, that make information easier to reach, faster, and more accurate. Behind that is hands-on "
         "administrative experience at every level, from data entry up to supporting General Managers and business owners.",
